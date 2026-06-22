@@ -24,7 +24,6 @@
     </button>
     <nav class="nav">
       <a href="#overview">Overview</a>
-      <a href="#globe">Globe</a>
       <a href="#flights">Flights</a>
       <a href="#helsinki">Helsinki</a>
       <a href="#singapore">Singapore</a>
@@ -40,19 +39,191 @@
       <h1>The long way <em>south.</em></h1>
       <p class="hero-sub">Frankfurt to Helsinki to Singapore to Phú&nbsp;Quốc — and home again. Seventeen days chasing the warmth, late March into April.</p>
 
-      <div class="ribbon" role="img" aria-label="Route: Frankfurt, Helsinki, Singapore, Phú Quốc, Singapore, Frankfurt">
-        <div class="ribbon-track">
-          <div class="ribbon-line" aria-hidden="true"></div>
-          <div class="ribbon-plane" aria-hidden="true">✈</div>
-          <ol class="ribbon-stops" aria-hidden="true">
-            <li><span class="rb-dot"></span><span class="rb-code">FRA</span></li>
-            <li><span class="rb-dot"></span><span class="rb-code">HEL</span></li>
-            <li><span class="rb-dot"></span><span class="rb-code">SIN</span></li>
-            <li><span class="rb-dot"></span><span class="rb-code">PQC</span></li>
-            <li><span class="rb-dot"></span><span class="rb-code">SIN</span></li>
-            <li><span class="rb-dot"></span><span class="rb-code">FRA</span></li>
-          </ol>
+      <div class="scene" role="img" aria-label="Retro travel animation: a plane flying past the landmarks of Helsinki in Finland, Singapore, and the tropical beaches of Phú Quốc in Vietnam, looping forever.">
+        <svg class="scene-svg" viewBox="0 0 900 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="2700" y2="0">
+              <stop offset="0" stop-color="#a9d2e6"/>
+              <stop offset="0.32" stop-color="#9bcdd9"/>
+              <stop offset="0.42" stop-color="#62c1be"/>
+              <stop offset="0.50" stop-color="#3fb1a8"/>
+              <stop offset="0.60" stop-color="#5cb89e"/>
+              <stop offset="0.70" stop-color="#c9b06a"/>
+              <stop offset="0.80" stop-color="#f2a85a"/>
+              <stop offset="0.87" stop-color="#ef8a5b"/>
+              <stop offset="0.94" stop-color="#cdb486"/>
+              <stop offset="1" stop-color="#a9d2e6"/>
+            </linearGradient>
+            <linearGradient id="vlight" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffffff" stop-opacity=".30"/>
+              <stop offset="0.45" stop-color="#ffffff" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="sea" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="2700" y2="0">
+              <stop offset="0" stop-color="#38647c"/>
+              <stop offset="0.32" stop-color="#356f80"/>
+              <stop offset="0.50" stop-color="#1f8f86"/>
+              <stop offset="0.70" stop-color="#1ba7ad"/>
+              <stop offset="0.82" stop-color="#27bccb"/>
+              <stop offset="0.94" stop-color="#5a93a3"/>
+              <stop offset="1" stop-color="#38647c"/>
+            </linearGradient>
+            <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+              <stop offset="0" stop-color="#fff2cf"/>
+              <stop offset="0.45" stop-color="#ffd479"/>
+              <stop offset="1" stop-color="#f2994a"/>
+            </radialGradient>
+
+            <g id="spruce"><path d="M0 -58 L8 -38 L3.5 -38 L12 -18 L6 -18 L16 4 L-16 4 L-6 -18 L-12 -18 L-3.5 -38 L-8 -38 Z" fill="#2f5e4f"/><rect x="-2.4" y="2" width="4.8" height="8" fill="#5a4632"/></g>
+
+            <g id="palm">
+              <path d="M0 4 Q-4 -32 -9 -64" stroke="#7a5b3a" stroke-width="7" fill="none" stroke-linecap="round"/>
+              <g fill="#2f7d52">
+                <path d="M-9 -64 Q-38 -76 -58 -60 Q-34 -68 -9 -61 Z"/>
+                <path d="M-9 -64 Q-32 -90 -54 -90 Q-28 -80 -9 -66 Z"/>
+                <path d="M-9 -64 Q2 -96 26 -98 Q4 -84 -7 -66 Z"/>
+                <path d="M-9 -64 Q22 -86 48 -78 Q22 -74 -7 -61 Z"/>
+              </g>
+              <g fill="#caa05a"><circle cx="-9" cy="-60" r="3"/><circle cx="-3" cy="-58" r="3"/><circle cx="-13" cy="-57" r="3"/></g>
+            </g>
+
+            <g id="super">
+              <path d="M-4 4 L-7 -72 L7 -72 L4 4 Z" fill="#6a5038"/>
+              <g stroke="#8a6a44" stroke-width="2"><line x1="0" y1="-72" x2="-26" y2="-96"/><line x1="0" y1="-72" x2="0" y2="-104"/><line x1="0" y1="-72" x2="26" y2="-96"/></g>
+              <path d="M-32 -96 Q0 -116 32 -96 Q28 -76 0 -80 Q-28 -76 -32 -96 Z" fill="#1f8f7e"/>
+              <g fill="#8fe0cf"><circle cx="-16" cy="-94" r="2.4"/><circle cx="0" cy="-99" r="2.4"/><circle cx="16" cy="-94" r="2.4"/><circle cx="-8" cy="-88" r="2.2"/><circle cx="9" cy="-88" r="2.2"/></g>
+            </g>
+
+            <g id="cloud" fill="#ffffff"><ellipse cx="0" cy="0" rx="34" ry="15"/><ellipse cx="-27" cy="7" rx="22" ry="11"/><ellipse cx="27" cy="7" rx="24" ry="11"/></g>
+            <g id="bird" fill="none" stroke="#2c3d4d" stroke-width="2" stroke-linecap="round"><path d="M0 0 q7 -7 13 0 q6 -7 13 0"/></g>
+
+            <g id="strip">
+              <rect x="0" y="0" width="2700" height="252" fill="url(#sky)"/>
+              <rect x="0" y="0" width="2700" height="200" fill="url(#vlight)"/>
+              <rect x="0" y="250" width="2700" height="110" fill="url(#sea)"/>
+              <g opacity=".16" fill="#ffffff"><rect x="0" y="252" width="2700" height="3"/><rect x="0" y="262" width="2700" height="2"/></g>
+
+              <!-- clouds, moving with the scene -->
+              <g opacity=".88">
+                <use href="#cloud" transform="translate(140 70) scale(.9)"/>
+                <use href="#cloud" transform="translate(640 48) scale(.7)" opacity=".8"/>
+                <use href="#cloud" transform="translate(1080 86) scale(1)"/>
+                <use href="#cloud" transform="translate(1520 60) scale(.75)" opacity=".75"/>
+                <use href="#cloud" transform="translate(1980 92) scale(.85)" opacity=".7"/>
+                <use href="#cloud" transform="translate(2430 64) scale(.7)" opacity=".7"/>
+              </g>
+
+              <!-- ===================== HELSINKI ===================== -->
+              <g transform="translate(0 0)">
+                <g fill="#5e7c8f" opacity=".5">
+                  <rect x="400" y="176" width="26" height="74"/><rect x="432" y="158" width="22" height="92"/>
+                  <rect x="540" y="170" width="24" height="80"/><rect x="572" y="186" width="20" height="64"/>
+                </g>
+                <use href="#spruce" transform="translate(78 250) scale(1)"/>
+                <use href="#spruce" transform="translate(126 252) scale(.66)"/>
+                <use href="#spruce" transform="translate(792 250) scale(.92)"/>
+                <use href="#spruce" transform="translate(838 253) scale(.6)"/>
+                <!-- Helsinki Cathedral -->
+                <g transform="translate(250 0)">
+                  <rect x="-82" y="218" width="164" height="34" fill="#eef3f7"/>
+                  <g fill="#dde7ee"><rect x="-70" y="190" width="9" height="30"/><rect x="-52" y="190" width="9" height="30"/><rect x="-34" y="190" width="9" height="30"/><rect x="25" y="190" width="9" height="30"/><rect x="43" y="190" width="9" height="30"/><rect x="61" y="190" width="9" height="30"/></g>
+                  <path d="M-74 190 L0 168 L74 190 Z" fill="#f5f9fc"/>
+                  <path d="M-34 190 Q-34 132 0 122 Q34 132 34 190 Z" fill="#f0f5f8"/>
+                  <ellipse cx="0" cy="190" rx="34" ry="6" fill="#dde7ee"/>
+                  <path d="M-26 150 Q0 116 26 150 Z" fill="#2f9e8f"/>
+                  <circle cx="0" cy="118" r="7" fill="#2f9e8f"/>
+                  <rect x="-1.6" y="98" width="3.2" height="16" fill="#2f9e8f"/><rect x="-7" y="103" width="14" height="3.2" fill="#2f9e8f"/>
+                  <g><circle cx="-58" cy="176" r="11" fill="#f0f5f8"/><path d="M-67 176 Q-58 162 -49 176 Z" fill="#2f9e8f"/><circle cx="58" cy="176" r="11" fill="#f0f5f8"/><path d="M49 176 Q58 162 67 176 Z" fill="#2f9e8f"/></g>
+                </g>
+                <!-- Finnair SkyWheel -->
+                <g transform="translate(662 188)">
+                  <path d="M-22 64 L0 0 L22 64" fill="none" stroke="#416075" stroke-width="3"/>
+                  <circle r="56" fill="none" stroke="#4d6e84" stroke-width="3"/>
+                  <g stroke="#5c7e94" stroke-width="1.6"><line x1="0" y1="0" x2="0" y2="-56"/><line x1="0" y1="0" x2="40" y2="-40"/><line x1="0" y1="0" x2="56" y2="0"/><line x1="0" y1="0" x2="40" y2="40"/><line x1="0" y1="0" x2="0" y2="56"/><line x1="0" y1="0" x2="-40" y2="40"/><line x1="0" y1="0" x2="-56" y2="0"/><line x1="0" y1="0" x2="-40" y2="-40"/></g>
+                  <g fill="#1f6f9c"><circle cx="0" cy="-56" r="5"/><circle cx="40" cy="-40" r="5"/><circle cx="56" cy="0" r="5"/><circle cx="40" cy="40" r="5"/><circle cx="0" cy="56" r="5"/><circle cx="-40" cy="40" r="5"/><circle cx="-56" cy="0" r="5"/><circle cx="-40" cy="-40" r="5"/></g>
+                  <circle r="6" fill="#416075"/>
+                </g>
+                <path d="M0 252 H900 V286 Q650 274 360 284 Q150 290 0 280 Z" fill="#f2f7fb"/>
+              </g>
+
+              <!-- ===================== SINGAPORE ===================== -->
+              <g transform="translate(900 0)">
+                <g fill="#2f6f72" opacity=".45"><rect x="60" y="170" width="22" height="80"/><rect x="88" y="150" width="18" height="100"/><rect x="690" y="166" width="20" height="84"/><rect x="714" y="184" width="16" height="66"/></g>
+                <!-- Marina Bay Sands -->
+                <g transform="translate(240 0)">
+                  <path d="M-104 250 L-92 96 L-80 96 L-86 250 Z" fill="#cdd9e0"/>
+                  <path d="M-16 250 L-12 92 L0 92 L-2 250 Z" fill="#dbe6ec"/>
+                  <path d="M70 250 L60 96 L72 96 L86 250 Z" fill="#cdd9e0"/>
+                  <path d="M-110 92 Q-12 70 92 86 L92 100 Q-12 84 -110 106 Z" fill="#eef3f6"/>
+                  <ellipse cx="92" cy="93" rx="9" ry="11" fill="#2f7d6e"/>
+                </g>
+                <!-- Supertrees -->
+                <use href="#super" transform="translate(452 250) scale(.92)"/>
+                <use href="#super" transform="translate(516 250) scale(1.12)"/>
+                <use href="#super" transform="translate(584 250) scale(.84)"/>
+                <!-- Singapore Flyer -->
+                <g transform="translate(762 176)">
+                  <path d="M-20 76 L0 4 L20 76" fill="none" stroke="#2f6f72" stroke-width="3"/>
+                  <circle r="60" fill="none" stroke="#2f8f8a" stroke-width="3"/>
+                  <circle r="60" fill="none" stroke="#7fd0c6" stroke-width="1" stroke-dasharray="3 7"/>
+                  <g fill="#119c8b"><circle cx="0" cy="-60" r="5"/><circle cx="42" cy="-42" r="5"/><circle cx="60" cy="0" r="5"/><circle cx="42" cy="42" r="5"/><circle cx="0" cy="60" r="5"/><circle cx="-42" cy="42" r="5"/><circle cx="-60" cy="0" r="5"/><circle cx="-42" cy="-42" r="5"/></g>
+                  <circle r="6" fill="#2f6f72"/>
+                </g>
+                <use href="#bird" transform="translate(360 90) scale(.7)"/>
+                <use href="#bird" transform="translate(420 74) scale(.5)"/>
+              </g>
+
+              <!-- ===================== PHÚ QUỐC, VIETNAM ===================== -->
+              <g transform="translate(1800 0)">
+                <circle cx="540" cy="150" r="74" fill="url(#sun)"/>
+                <circle cx="540" cy="150" r="100" fill="#ffd479" opacity=".18"/>
+                <g stroke="#e2603b" stroke-width="2" opacity=".5"><line x1="270" y1="250" x2="900" y2="250"/></g>
+                <!-- cable car (Hòn Thơm) -->
+                <g stroke="#2c3d4d" fill="none">
+                  <path d="M150 96 L430 132" stroke-width="2"/>
+                  <path d="M430 132 L690 150" stroke-width="2"/>
+                  <g stroke-width="4"><path d="M430 250 L430 124"/><path d="M414 250 L430 124 L446 250" stroke-width="2.4"/><path d="M690 250 L690 142"/><path d="M674 250 L690 142 L706 250" stroke-width="2.4"/></g>
+                </g>
+                <g fill="#e2603b" stroke="#2c3d4d" stroke-width="1.4"><rect x="292" y="118" width="20" height="13" rx="3"/><rect x="566" y="142" width="20" height="13" rx="3"/></g>
+                <!-- palms -->
+                <use href="#palm" transform="translate(120 250) scale(1.05)"/>
+                <use href="#palm" transform="translate(778 250) scale(1.18)"/>
+                <!-- beach + sea -->
+                <path d="M0 250 H900 V360 H0 Z" fill="#27bccb"/>
+                <path d="M0 360 H900 V300 Q620 282 330 300 Q150 312 0 300 Z" fill="#f6eccb"/>
+                <path d="M0 360 H900 V322 Q610 308 320 322 Q150 330 0 322 Z" fill="#fbf6e6"/>
+                <!-- round basket boat -->
+                <g transform="translate(322 286)"><path d="M-26 0 Q0 22 26 0 Z" fill="#b9854a" stroke="#7a5b3a" stroke-width="2"/><path d="M-26 0 Q0 8 26 0" fill="none" stroke="#caa05a" stroke-width="2"/></g>
+                <use href="#bird" transform="translate(360 96) scale(.7)"/>
+                <use href="#bird" transform="translate(432 78) scale(.5)"/>
+              </g>
+            </g>
+          </defs>
+
+          <g class="scene-strip">
+            <use href="#strip" x="0"/>
+            <use href="#strip" x="2700"/>
+          </g>
+        </svg>
+
+        <div class="scene-plane" aria-hidden="true">
+          <svg viewBox="0 0 124 58">
+            <path d="M16 31 L4 9 L26 27 Z" fill="#e2603b" stroke="#16202b" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M54 32 L42 50 L74 34 Z" fill="#3e7cb1" stroke="#16202b" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M8 30 Q44 19 96 22 L110 25 Q119 27 116 31 Q119 35 110 36 L96 39 Q44 41 8 30 Z" fill="#f4f7fb" stroke="#16202b" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M104 27 Q113 28 115 31 Q113 34 104 35 Z" fill="#16202b"/>
+            <path d="M24 30 L96 28.5" stroke="#f2994a" stroke-width="2.4"/>
+            <g fill="#16202b"><circle cx="42" cy="29" r="2"/><circle cx="54" cy="28.7" r="2"/><circle cx="66" cy="28.4" r="2"/><circle cx="78" cy="28.2" r="2"/></g>
+          </svg>
         </div>
+
+        <div class="scene-cap" aria-hidden="true">
+          <span>✦ Helsinki · Finland</span>
+          <span>✦ Singapore</span>
+          <span>✦ Phú Quốc · Vietnam</span>
+        </div>
+
+        <div class="scene-fx scene-grain" aria-hidden="true"></div>
+        <div class="scene-fx scene-vignette" aria-hidden="true"></div>
       </div>
 
       <div class="chips">
@@ -63,7 +234,7 @@
       </div>
 
       <div class="hero-cta">
-        <a href="#globe" class="btn btn-light">🌍 Fly the route</a>
+        <a href="#overview" class="btn btn-light">🗺️ The full plan</a>
         <a href="#helsinki" class="btn btn-light">🗺️ Helsinki day</a>
         <a href="#phuquoc" class="btn btn-light">🌴 Phú Quốc must‑dos</a>
       </div>
@@ -83,9 +254,9 @@
         <div class="tl-item tl-hel">
           <div class="tl-dot">🇫🇮</div>
           <div class="tl-body">
-            <span class="tl-date">Thu 19 – Fri 20 Mar</span>
+            <span class="tl-date">Fri 19 – Sat 20 Mar</span>
             <h3>Helsinki — 1 night</h3>
-            <p>Evening flight from Frankfurt, overnight at Scandic Grand Central, then a full‑day family sightseeing loop before the midnight hop to Asia.</p>
+            <p>Evening flight from Frankfurt, overnight at <a class="hotel-link" href="https://www.expedia.de/Helsinki-Hotels-Scandic-Grand-Central-Helsinki.h59652561.Hotel-Information" target="_blank" rel="noopener">Scandic Grand Central</a>, then a full‑day family sightseeing loop before the midnight hop to Asia.</p>
           </div>
         </div>
         <div class="tl-item tl-sin">
@@ -93,31 +264,31 @@
           <div class="tl-body">
             <span class="tl-date">Sun 21 – Wed 24 Mar</span>
             <h3>Singapore — 3 nights</h3>
-            <p>Grand Copthorne Waterfront, a 1‑bedroom apartment by the river. Two packed sightseeing days: Marina Bay + Sentosa.</p>
+            <p><a class="hotel-link" href="https://www.expedia.de/Singapore-Hotels-Grand-Copthorne-Waterfront-Hotel-Singapore.h553889.Hotel-Information" target="_blank" rel="noopener">Grand Copthorne Waterfront</a>, a 1‑bedroom apartment by the river. Two packed sightseeing days: Marina Bay + Sentosa.</p>
           </div>
         </div>
         <div class="tl-item tl-pq">
           <div class="tl-dot">🌴</div>
           <div class="tl-body">
-            <span class="tl-date">Wed 24 Mar – Thu 2 Apr</span>
+            <span class="tl-date">Wed 24 Mar – Fri 2 Apr</span>
             <h3>Phú Quốc — 9 nights</h3>
-            <p>New World Phu Quoc, a Premium 2‑bedroom pool villa on Khem Beach. Cable cars, island snorkelling and a wildlife safari.</p>
+            <p><a class="hotel-link" href="https://www.expedia.de/Phu-Quoc-Hotels-New-World-Phu-Quoc-Resort.h66527269.Hotel-Information" target="_blank" rel="noopener">New World Phu Quoc</a>, a Premium 2‑bedroom pool villa on Khem Beach. Cable cars, island snorkelling and a wildlife safari.</p>
           </div>
         </div>
         <div class="tl-item tl-sin">
           <div class="tl-dot">🏖️</div>
           <div class="tl-body">
-            <span class="tl-date">Thu 2 – Fri 3 Apr</span>
+            <span class="tl-date">Fri 2 – Sat 3 Apr</span>
             <h3>Sentosa Island — 1 night</h3>
-            <p>Scoot back from Phú Quốc on 2 Apr and check into Village Hotel Sentosa — a beach sunset, then a fun last day right on the island.</p>
+            <p>Scoot back from Phú Quốc on 2 Apr and check into <a class="hotel-link" href="https://www.expedia.de/Singapore-Hotels-Village-Hotel-Sentosa-By-Far-East-Hospitality.h31063523.Hotel-Information" target="_blank" rel="noopener">Village Hotel Sentosa</a> — a beach sunset, then a fun last day right on the island.</p>
           </div>
         </div>
         <div class="tl-item tl-home">
           <div class="tl-dot">🏠</div>
           <div class="tl-body">
-            <span class="tl-date">Fri 3 – Sat 4 Apr</span>
+            <span class="tl-date">Sat 3 – Sun 4 Apr</span>
             <h3>Fly home</h3>
-            <p>The long evening Finnair flight from Singapore, landing back in Frankfurt on Saturday morning.</p>
+            <p>The long evening Finnair flight from Singapore, landing back in Frankfurt on Sunday morning.</p>
           </div>
         </div>
       </div>
@@ -125,35 +296,6 @@
       <div class="callout">
         <strong>Good to know</strong> — The trip uses two airlines: <strong>Finnair</strong> for the long‑haul Frankfurt ↔ Helsinki ↔ Singapore legs, and <strong>Scoot</strong> for the two short Singapore ↔ Phú Quốc hops (booked together with the resort as a package). The Scoot return lands in Singapore on <strong>2 Apr at 15:30</strong>, but the homebound Finnair flight doesn't leave until the evening of <strong>3 Apr</strong> — so you'll have a night on <strong>Sentosa Island</strong> (2 → 3 April) before flying home.
       </div>
-    </section>
-
-    <!-- ============ GLOBE / JOURNEY ============ -->
-    <section id="globe" class="section globe-section">
-      <p class="eyebrow">Interactive · drag · zoom · or step leg by leg</p>
-      <h2 class="section-title">Fly the whole route</h2>
-      <p class="section-lead">Spin the Earth, or walk the trip one flight at a time — Frankfurt to Phú Quốc and all the way back.</p>
-
-      <div class="globe-wrap">
-        <div id="globeViz" class="globe-viz" role="img" aria-label="Interactive 3D globe of the trip route"></div>
-        <div class="globe-caption" id="globeCaption">
-          <span class="gc-step">Stop 1 / 6</span>
-          <h3 class="gc-title">Frankfurt</h3>
-          <p class="gc-sub">Home · trip start</p>
-          <p class="gc-leg" style="display:none"></p>
-        </div>
-        <div class="globe-fallback" id="globeFallback" hidden>
-          <p>🌐 The 3D globe couldn't load — it needs an internet connection.</p>
-          <p><strong>Frankfurt → Helsinki → Singapore → Phú Quốc → Singapore (Sentosa) → Frankfurt</strong></p>
-        </div>
-      </div>
-
-      <div class="globe-controls">
-        <button class="gbtn" id="globePrev" type="button">← Back</button>
-        <button class="gbtn gbtn-play" id="globePlay" type="button">▶ Play tour</button>
-        <button class="gbtn" id="globeNext" type="button">Next →</button>
-      </div>
-      <div class="globe-dots" id="globeDots"></div>
-      <p class="globe-hint">Drag to spin · scroll to zoom · or use the buttons to fly leg by leg</p>
     </section>
 
     <!-- ============ FLIGHTS ============ -->
@@ -168,7 +310,7 @@
           <div class="flight-info">
             <strong>Fri, 19 Mar 2027</strong>
             <span>19:25 → 22:55 · 2 h 30 m · Nonstop</span>
-            <span class="flight-airline">Finnair</span>
+            <span class="flight-airline">Finnair · AY1416 · Economy Classic</span>
           </div>
         </article>
         <article class="flight">
@@ -176,7 +318,7 @@
           <div class="flight-info">
             <strong>Sun, 21 Mar 2027</strong>
             <span>00:05 → 18:40 · 12 h 35 m · Nonstop</span>
-            <span class="flight-airline">Finnair</span>
+            <span class="flight-airline">Finnair · AY131 · Economy Classic</span>
           </div>
         </article>
         <article class="flight flight-scoot">
@@ -190,7 +332,7 @@
         <article class="flight flight-scoot">
           <div class="flight-route"><span>PQC</span><span class="flight-line">✈</span><span>SIN</span></div>
           <div class="flight-info">
-            <strong>Thu, 2 Apr 2027</strong>
+            <strong>Fri, 2 Apr 2027</strong>
             <span>12:25 → 15:30 · 2 h 05 m · Nonstop</span>
             <span class="flight-airline">Scoot · TR 529</span>
           </div>
@@ -199,8 +341,9 @@
           <div class="flight-route"><span>SIN</span><span class="flight-line">✈</span><span>FRA</span></div>
           <div class="flight-info">
             <strong>Sat, 3 Apr 2027</strong>
-            <span>21:35 → 09:20<sup>+1</sup> · 17 h 45 m · 1 stop (1 h 40 m HEL)</span>
-            <span class="flight-airline">Finnair · arrives Sun 4 Apr</span>
+            <span>21:35 → 09:20<sup>+1</sup> · 17 h 45 m · 1 stop (HEL)</span>
+            <span>Arrives Frankfurt Sun, 4 Apr</span>
+            <span class="flight-airline">Finnair · AY132 + AY1411 · Economy Classic</span>
           </div>
         </article>
       </div>
@@ -220,7 +363,7 @@
       <div class="card hotel-card">
         <div class="hotel-emoji">🛏️</div>
         <div class="hotel-text">
-          <h3>Scandic Grand Central Helsinki</h3>
+          <h3><a class="hotel-link" href="https://www.expedia.de/Helsinki-Hotels-Scandic-Grand-Central-Helsinki.h59652561.Hotel-Information" target="_blank" rel="noopener">Scandic Grand Central Helsinki</a></h3>
           <p>1 night · 19 → 20 March. Right beside the Central Railway Station and the Oodi library — you can walk to almost everything.</p>
           <a class="btn btn-map" target="_blank" rel="noopener"
              href="https://www.google.com/maps/search/?api=1&query=Scandic+Grand+Central+Helsinki">📍 Open hotel in Maps</a>
@@ -266,7 +409,7 @@
       <div class="card hotel-card">
         <div class="hotel-emoji">🏙️</div>
         <div class="hotel-text">
-          <h3>Grand Copthorne Waterfront — 1‑Bedroom Apartment</h3>
+          <h3><a class="hotel-link" href="https://www.expedia.de/Singapore-Hotels-Grand-Copthorne-Waterfront-Hotel-Singapore.h553889.Hotel-Information" target="_blank" rel="noopener">Grand Copthorne Waterfront — 1‑Bedroom Apartment</a></h3>
           <p>3 nights · 21 → 24 March · on the Singapore River.</p>
           <ul class="facts">
             <li>55 m² · sleeps 4</li>
@@ -285,19 +428,19 @@
           <div class="route-head">
             <h3>Day 1 · Marina Bay</h3>
             <a class="btn btn-route" target="_blank" rel="noopener"
-               href="https://www.google.com/maps/dir/Grand+Copthorne+Waterfront+Hotel+Singapore/Gardens+by+the+Bay/Marina+Bay+Sands/ArtScience+Museum+Singapore/Merlion+Park+Singapore/Clarke+Quay+Singapore">
+               href="https://www.google.com/maps/dir/Grand+Copthorne+Waterfront+Hotel+Singapore/Clarke+Quay+Singapore/Merlion+Park+Singapore/ArtScience+Museum+Singapore/Marina+Bay+Sands/Gardens+by+the+Bay">
               ▶ Open in Maps
             </a>
           </div>
-          <p class="route-note">Icons of the bay — futuristic gardens, the giant ship‑topped hotel, and the river back home for dinner.</p>
+          <p class="route-note">Icons of the bay — start by the river, loop east around the waterfront, and finish under the Supertrees after dark.</p>
           <ol class="stops">
-            <li><strong>Gardens by the Bay</strong> — Cloud Forest, Supertrees 🌳</li>
-            <li><strong>Marina Bay Sands</strong> — SkyPark views</li>
+            <li><strong>Clarke Quay</strong> — riverside start, steps from the hotel ☕</li>
+            <li><strong>Merlion Park</strong> — the classic photo 📸</li>
             <li><strong>ArtScience Museum</strong> — Future World, hands‑on for kids 🎮</li>
-            <li><strong>Merlion Park</strong> — the classic photo</li>
-            <li><strong>Clarke Quay</strong> — riverside dinner, near the hotel</li>
+            <li><strong>Marina Bay Sands</strong> — SkyPark views</li>
+            <li><strong>Gardens by the Bay</strong> — Cloud Forest &amp; Supertrees, finish here after dark 🌳</li>
           </ol>
-          <p class="route-tip">💡 Stay after dark for the <strong>Garden Rhapsody</strong> light show at the Supertrees (free, nightly).</p>
+          <p class="route-tip">💡 Time it so you reach the Supertrees after sunset for the <strong>Garden Rhapsody</strong> light show (free, nightly at 7.45 &amp; 8.45 pm) — dinner at Satay by the Bay right there.</p>
         </div>
 
         <div class="card route-card">
@@ -334,7 +477,7 @@
       <div class="card hotel-card">
         <div class="hotel-emoji">🏝️</div>
         <div class="hotel-text">
-          <h3>New World Phu Quoc — Premium 2‑Bedroom Pool Villa</h3>
+          <h3><a class="hotel-link" href="https://www.expedia.de/Phu-Quoc-Hotels-New-World-Phu-Quoc-Resort.h66527269.Hotel-Information" target="_blank" rel="noopener">New World Phu Quoc — Premium 2‑Bedroom Pool Villa</a></h3>
           <p>9 nights · 24 March → 2 April · beachfront on Khem Beach, in the island's quiet south near An Thới. Booked together with the Scoot round‑trip flights as a package.</p>
           <a class="btn btn-map" target="_blank" rel="noopener"
              href="https://www.google.com/maps/search/?api=1&query=New+World+Phu+Quoc+Resort">📍 Open resort in Maps</a>
@@ -434,7 +577,7 @@
       <div class="card hotel-card">
         <div class="hotel-emoji">🌅</div>
         <div class="hotel-text">
-          <h3>Village Hotel Sentosa by Far East Hospitality — Family Room</h3>
+          <h3><a class="hotel-link" href="https://www.expedia.de/Singapore-Hotels-Village-Hotel-Sentosa-By-Far-East-Hospitality.h31063523.Hotel-Information" target="_blank" rel="noopener">Village Hotel Sentosa by Far East Hospitality — Family Room</a></h3>
           <p>1 night · 2 → 3 April · up at Imbiah Lookout, walkable to the beaches, luge and cable car.</p>
           <ul class="facts">
             <li>36 m² · sleeps 4</li>
@@ -480,7 +623,5 @@
   <a href="#top" class="to-top" aria-label="Back to top">↑</a>
 
   <script src="script.js"></script>
-  <script src="https://unpkg.com/globe.gl@2"></script>
-  <script src="globe.js"></script>
 </body>
 </html>

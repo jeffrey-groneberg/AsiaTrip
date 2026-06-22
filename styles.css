@@ -136,39 +136,78 @@ img { max-width: 100%; }
   color: rgba(255,255,255,.82); margin: 22px 0 0; max-width: 48ch;
 }
 
-/* ---- the route ribbon: the page's signature ---- */
-.ribbon {
-  position: relative; margin: clamp(34px, 6vw, 52px) 0 8px;
-  padding: 0 6px;
+/* ---- retro travel-poster scene: the page's signature ---- */
+.scene {
+  position: relative; isolation: isolate;
+  margin: clamp(30px, 6vw, 50px) 0 10px;
+  width: 100%; aspect-ratio: 900 / 360;
+  border-radius: 16px; overflow: hidden;
+  background: var(--night2);
+  box-shadow: 0 26px 64px -24px rgba(0,0,0,.72), inset 0 0 0 1px rgba(255,255,255,.09);
 }
-.ribbon-track { position: relative; height: 64px; }
-.ribbon-line {
-  position: absolute; left: 3%; right: 3%; top: 13px; height: 3px; border-radius: 3px;
-  background: linear-gradient(90deg, var(--nordic), var(--jade) 42%, var(--amber) 78%, var(--coral));
-  box-shadow: 0 0 22px rgba(242,153,74,.35);
+.scene-svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.scene-strip { animation: scene-scroll 34s linear infinite; will-change: transform; }
+@keyframes scene-scroll { from { transform: translateX(0); } to { transform: translateX(-2700px); } }
+
+/* film sprocket borders, top & bottom */
+.scene::before, .scene::after {
+  content: ""; position: absolute; left: 0; right: 0; height: 15px; z-index: 4; pointer-events: none;
+  background: #0b1120;
+  -webkit-mask: repeating-linear-gradient(90deg, #000 0 13px, transparent 13px 20px);
+          mask: repeating-linear-gradient(90deg, #000 0 13px, transparent 13px 20px);
 }
-.js .ribbon-line { clip-path: inset(0 100% 0 0); animation: ribbon-draw 1.5s .25s cubic-bezier(.6,.0,.2,1) forwards; }
-@keyframes ribbon-draw { to { clip-path: inset(0 0 0 0); } }
-.ribbon-plane {
-  position: absolute; top: -3px; left: 3%;
-  font-size: 1.2rem; color: #fff; transform: translateX(-50%);
-  filter: drop-shadow(0 4px 8px rgba(0,0,0,.4));
+.scene::before { top: 0; }
+.scene::after { bottom: 0; }
+
+/* the always-centred plane */
+.scene-plane {
+  position: absolute; left: 50%; top: 45%; z-index: 3;
+  width: clamp(74px, 12vw, 108px);
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 9px 11px rgba(0,0,0,.34));
+  animation: scene-bob 5s ease-in-out infinite;
 }
-.js .ribbon-plane { left: 3%; animation: plane-taxi 1.6s .2s cubic-bezier(.6,.0,.2,1) forwards; }
-@keyframes plane-taxi { from { left: 3%; } to { left: 97%; } }
-.ribbon-stops {
-  position: absolute; inset: 0; margin: 0; padding: 0; list-style: none;
-  display: flex; justify-content: space-between; align-items: flex-start;
+.scene-plane svg { display: block; width: 100%; height: auto; }
+.scene-plane::before {
+  content: ""; position: absolute; top: 50%; right: 84%;
+  width: 56vw; max-width: 440px; height: 6px; border-radius: 6px;
+  transform: translateY(-50%);
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.6));
+  filter: blur(1.4px); opacity: .82;
 }
-.ribbon-stops li { display: grid; justify-items: center; gap: 9px; }
-.rb-dot {
-  width: 13px; height: 13px; border-radius: 50%;
-  background: #fff; border: 3px solid var(--night);
-  box-shadow: 0 0 0 2px rgba(255,255,255,.5);
+@keyframes scene-bob {
+  0%, 100% { transform: translate(-50%, -54%); }
+  50%      { transform: translate(-50%, -43%); }
 }
-.rb-code { font-family: var(--font-mono); font-weight: 600; font-size: .82rem; letter-spacing: .06em; color: rgba(255,255,255,.9); }
-.ribbon-stops li:nth-child(1) .rb-dot { box-shadow: 0 0 0 2px var(--nordic); }
-.ribbon-stops li:nth-child(4) .rb-dot { box-shadow: 0 0 0 2px var(--amber); }
+
+/* city captions, cross-fading in time with the scenery */
+.scene-cap { position: absolute; left: 0; right: 0; bottom: 32px; z-index: 3; text-align: center; pointer-events: none; }
+.scene-cap span {
+  position: absolute; left: 0; right: 0; opacity: 0;
+  font-family: var(--font-mono); font-size: clamp(.62rem, 1.7vw, .82rem);
+  letter-spacing: .18em; text-transform: uppercase; color: #fff;
+  text-shadow: 0 2px 12px rgba(8,12,22,.6);
+  animation: cap-cycle 34s linear infinite;
+}
+.scene-cap span:nth-child(1) { animation-delay: 0s; }
+.scene-cap span:nth-child(2) { animation-delay: -11.333s; }
+.scene-cap span:nth-child(3) { animation-delay: -22.666s; }
+@keyframes cap-cycle {
+  0% { opacity: 0; transform: translateY(4px); }
+  4% { opacity: 1; transform: translateY(0); }
+  27% { opacity: 1; transform: translateY(0); }
+  33%, 100% { opacity: 0; transform: translateY(-4px); }
+}
+
+/* finishing overlays */
+.scene-fx { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.scene-vignette { background:
+  radial-gradient(125% 95% at 50% 40%, transparent 52%, rgba(8,12,22,.5)),
+  linear-gradient(180deg, transparent 68%, rgba(8,12,22,.42)); }
+.scene-grain {
+  opacity: .09; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
 
 /* ---- boarding-pass fact chips (secondary, not the hero) ---- */
 .chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 30px 0 30px; }
@@ -244,6 +283,23 @@ a:focus-visible, button:focus-visible {
 .tl-body p { margin: 0; color: var(--ink-soft); font-size: .96rem; }
 .tl-date { font-family: var(--font-mono); font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); }
 
+/* Bold, verified hotel links (overview timeline + hotel cards) → expedia.de room pages */
+.hotel-link {
+  color: var(--nordic);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, currentColor 38%, transparent);
+  transition: text-decoration-color .15s ease, color .15s ease;
+}
+.hotel-link:hover,
+.hotel-link:focus-visible { text-decoration-color: currentColor; }
+.tl-sin .hotel-link,
+.city-sin .hotel-link { color: var(--jade); }
+.tl-pq .hotel-link,
+.city-pq .hotel-link { color: var(--coral); }
+
 /* ====================== CALLOUT ====================== */
 .callout {
   background: #fff; border: 1px solid var(--line);
@@ -252,55 +308,6 @@ a:focus-visible, button:focus-visible {
   box-shadow: var(--shadow-sm);
 }
 .callout strong { color: var(--coral); }
-
-/* ====================== GLOBE (dark bookend) ====================== */
-.globe-section {
-  max-width: none;
-  background: radial-gradient(900px 480px at 50% -10%, rgba(62,124,177,.22), transparent 60%), linear-gradient(180deg, var(--night2), var(--night));
-  color: #fff;
-}
-.globe-section > * { max-width: var(--maxw); margin-left: auto; margin-right: auto; }
-.globe-section .eyebrow { color: rgba(255,255,255,.6); }
-.globe-section .section-lead { color: rgba(255,255,255,.78); }
-.globe-wrap {
-  position: relative; margin-top: 30px;
-  border-radius: var(--radius-lg); overflow: hidden;
-  border: 1px solid rgba(255,255,255,.1);
-  background: #050a15;
-}
-.globe-viz { width: 100%; height: 480px; }
-.globe-caption {
-  position: absolute; left: 18px; bottom: 18px; z-index: 2;
-  background: rgba(8, 14, 26, .72); backdrop-filter: blur(8px);
-  border: 1px solid rgba(255,255,255,.12); border-radius: 14px;
-  padding: 14px 18px; max-width: 280px;
-}
-.gc-step { font-family: var(--font-mono); font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; color: var(--amber); }
-.gc-title { font-size: 1.5rem; margin: 4px 0 2px; color: #fff; }
-.gc-sub { margin: 0; font-size: .9rem; color: rgba(255,255,255,.78); }
-.gc-leg { margin: 8px 0 0; font-family: var(--font-mono); font-size: .78rem; color: rgba(255,255,255,.9); }
-.globe-fallback { padding: 40px 24px; text-align: center; color: rgba(255,255,255,.85); }
-.globe-fallback strong { color: var(--amber); }
-.globe-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 22px; }
-.gbtn {
-  font-family: var(--font-mono); font-size: .82rem; font-weight: 600;
-  color: #fff; background: rgba(255,255,255,.08);
-  border: 1px solid rgba(255,255,255,.22); border-radius: 9px;
-  padding: 10px 16px; cursor: pointer; transition: background .2s, border-color .2s, transform .15s;
-}
-.gbtn:hover { background: rgba(255,255,255,.16); border-color: rgba(255,255,255,.4); }
-.gbtn:active { transform: translateY(1px); }
-.gbtn-play { background: var(--amber); border-color: var(--amber); color: var(--night); }
-.gbtn-play:hover { background: #f4a868; border-color: #f4a868; }
-.globe-dots { display: flex; justify-content: center; gap: 10px; margin-top: 16px; }
-.gdot {
-  width: 11px; height: 11px; border-radius: 50%; padding: 0; cursor: pointer;
-  background: rgba(255,255,255,.25); border: 1px solid rgba(255,255,255,.35);
-  transition: background .2s, transform .2s;
-}
-.gdot:hover { transform: scale(1.25); }
-.gdot.active { background: var(--amber); border-color: var(--amber); }
-.globe-hint { text-align: center; margin: 16px 0 0; font-family: var(--font-mono); font-size: .72rem; letter-spacing: .06em; color: rgba(255,255,255,.5); }
 
 /* ====================== FLIGHTS = boarding passes ====================== */
 .flight-list { display: grid; gap: 14px; margin-top: 32px; }
@@ -441,15 +448,12 @@ a:focus-visible, button:focus-visible {
   .flight::before { width: 4px; }
   .hotel-card { flex-direction: column; }
   .route-head .btn-route { width: 100%; justify-content: center; }
-  .globe-viz { height: 380px; }
-  .globe-caption { left: 12px; right: 12px; bottom: 12px; max-width: none; }
   .leg-num { width: 52px; height: 52px; font-size: 1.3rem; }
-  .rb-code { font-size: .72rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; animation: none !important; }
-  .ribbon-line { clip-path: none; }
-  .ribbon-plane { left: 97%; }
+  /* freeze the scene on the Helsinki frame with its caption shown */
+  .scene-cap span:nth-child(1) { opacity: 1; }
 }
