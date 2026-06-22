@@ -119,9 +119,9 @@ a { color: inherit; }
 .flight-info strong { font-size: 1rem; }
 .flight-info span { color: var(--ink-soft); font-size: .92rem; }
 .flight-airline { font-weight: 600; color: var(--hel) !important; }
-.flight-tbd { border-style: dashed; background: #fbfcfe; }
-.flight-tbd .flight-line { color: var(--pq); }
-.flight-tbd .flight-airline { color: var(--pq) !important; }
+.flight-scoot { background: #fdfaf6; border-color: #f3dcc0; }
+.flight-scoot .flight-line { color: var(--pq); }
+.flight-scoot .flight-airline { color: var(--pq) !important; }
 
 /* ---------- CITY SECTIONS ---------- */
 .city-head { display: flex; align-items: center; gap: 18px; margin-bottom: 10px; }
