@@ -23,10 +23,12 @@
     </button>
     <nav class="nav">
       <a href="#overview">Overview</a>
+      <a href="#globe">Globe</a>
       <a href="#flights">Flights</a>
       <a href="#helsinki">Helsinki</a>
       <a href="#singapore">Singapore</a>
       <a href="#phuquoc">Phú Quốc</a>
+      <a href="#sentosa">Sentosa</a>
     </nav>
   </header>
 
@@ -82,19 +84,55 @@
             <p>New World Phu Quoc, a Premium 2‑bedroom pool villa on Khem Beach. Cable cars, island snorkelling and a wildlife safari.</p>
           </div>
         </div>
+        <div class="tl-item tl-sin">
+          <div class="tl-dot">🏖️</div>
+          <div class="tl-body">
+            <span class="tl-date">Thu 2 – Fri 3 Apr</span>
+            <h3>Sentosa Island — 1 night</h3>
+            <p>Scoot back from Phú Quốc on 2 Apr and check into Village Hotel Sentosa — a beach sunset, then a fun last day right on the island.</p>
+          </div>
+        </div>
         <div class="tl-item tl-home">
           <div class="tl-dot">🏠</div>
           <div class="tl-body">
-            <span class="tl-date">Thu 2 – Sat 4 Apr</span>
-            <h3>Singapore → home</h3>
-            <p>Scoot back to Singapore on 2 Apr, one last night in the city, then the long Finnair flight home on the evening of 3 Apr — landing in Frankfurt on Saturday morning.</p>
+            <span class="tl-date">Fri 3 – Sat 4 Apr</span>
+            <h3>Fly home</h3>
+            <p>The long evening Finnair flight from Singapore, landing back in Frankfurt on Saturday morning.</p>
           </div>
         </div>
       </div>
 
       <div class="callout">
-        <strong>Good to know</strong> — The trip uses two airlines: <strong>Finnair</strong> for the long‑haul Frankfurt ↔ Helsinki ↔ Singapore legs, and <strong>Scoot</strong> for the two short Singapore ↔ Phú Quốc hops (booked together with the resort as a package). The Scoot return lands in Singapore on <strong>2 Apr at 15:30</strong>, but the homebound Finnair flight doesn't leave until the evening of <strong>3 Apr</strong> — so you'll have a night in Singapore on 2 → 3 April before flying home.
+        <strong>Good to know</strong> — The trip uses two airlines: <strong>Finnair</strong> for the long‑haul Frankfurt ↔ Helsinki ↔ Singapore legs, and <strong>Scoot</strong> for the two short Singapore ↔ Phú Quốc hops (booked together with the resort as a package). The Scoot return lands in Singapore on <strong>2 Apr at 15:30</strong>, but the homebound Finnair flight doesn't leave until the evening of <strong>3 Apr</strong> — so you'll have a night on <strong>Sentosa Island</strong> (2 → 3 April) before flying home.
       </div>
+    </section>
+
+    <!-- ============ GLOBE / JOURNEY ============ -->
+    <section id="globe" class="section globe-section">
+      <h2 class="section-title">🌍 The whole journey</h2>
+      <p class="section-lead">Spin the Earth, or step through the trip one leg at a time — from Frankfurt all the way to Phú Quốc and back.</p>
+
+      <div class="globe-wrap">
+        <div id="globeViz" class="globe-viz" role="img" aria-label="Interactive 3D globe of the trip route"></div>
+        <div class="globe-caption" id="globeCaption">
+          <span class="gc-step">Stop 1 / 6</span>
+          <h3 class="gc-title">Frankfurt</h3>
+          <p class="gc-sub">Home · trip start</p>
+          <p class="gc-leg" style="display:none"></p>
+        </div>
+        <div class="globe-fallback" id="globeFallback" hidden>
+          <p>🌐 The 3D globe couldn't load — it needs an internet connection.</p>
+          <p><strong>Frankfurt → Helsinki → Singapore → Phú Quốc → Singapore (Sentosa) → Frankfurt</strong></p>
+        </div>
+      </div>
+
+      <div class="globe-controls">
+        <button class="gbtn" id="globePrev" type="button">← Back</button>
+        <button class="gbtn gbtn-play" id="globePlay" type="button">▶ Play tour</button>
+        <button class="gbtn" id="globeNext" type="button">Next →</button>
+      </div>
+      <div class="globe-dots" id="globeDots"></div>
+      <p class="globe-hint">Drag to spin · scroll to zoom · or use the buttons to fly leg by leg</p>
     </section>
 
     <!-- ============ FLIGHTS ============ -->
@@ -240,20 +278,20 @@
 
         <div class="card route-card">
           <div class="route-head">
-            <h3>Day 2 · Sentosa</h3>
+            <h3>Day 2 · Wildlife</h3>
             <a class="btn btn-route" target="_blank" rel="noopener"
-               href="https://www.google.com/maps/dir/Grand+Copthorne+Waterfront+Hotel+Singapore/Universal+Studios+Singapore/SEA+Aquarium+Singapore/Singapore+Cable+Car+Mount+Faber+Station/Grand+Copthorne+Waterfront+Hotel+Singapore">
+               href="https://www.google.com/maps/dir/Grand+Copthorne+Waterfront+Hotel+Singapore/Singapore+Zoo/River+Wonders+Singapore/Bird+Paradise+Singapore/Grand+Copthorne+Waterfront+Hotel+Singapore">
               ▶ Open in Maps
             </a>
           </div>
-          <p class="route-note">The island theme‑park day — pick one big park, then add the aquarium and the cable car.</p>
+          <p class="route-note">Singapore's famous wildlife parks, all side by side up in Mandai — an easy full day with pandas, orangutans and otters.</p>
           <ol class="stops">
-            <li><strong>Universal Studios Singapore</strong> — rides for both ages 🎢</li>
-            <li><strong>S.E.A. Aquarium</strong> — one of the world's largest 🐠</li>
-            <li><strong>Singapore Cable Car</strong> — glide over the harbour 🚠</li>
+            <li><strong>Singapore Zoo</strong> — free‑roaming orangutans 🦧</li>
+            <li><strong>River Wonders</strong> — giant pandas &amp; Amazon boat 🐼</li>
+            <li><strong>Bird Paradise</strong> — walk‑through aviaries 🦜</li>
             <li><strong>Back to the hotel</strong></li>
           </ol>
-          <p class="route-tip">💡 Universal alone can fill a day — the aquarium &amp; cable car are easy swaps if the kids want more rides.</p>
+          <p class="route-tip">💡 The parks share one entrance plaza. If the kids still have energy, the <strong>Night Safari</strong> next door is a magical evening add‑on.</p>
         </div>
       </div>
     </section>
@@ -357,6 +395,54 @@
       <p class="route-tip center">💡 Use the <strong>Grab</strong> app for cheap car rides, or the resort shuttle. Stores take cash (VND) and most take local cards; bring small notes for markets.</p>
     </section>
 
+    <!-- ============ SENTOSA FINALE ============ -->
+    <section id="sentosa" class="section city city-sin">
+      <div class="city-head">
+        <span class="city-emoji">🏖️</span>
+        <div>
+          <h2 class="section-title">Sentosa finale</h2>
+          <p class="section-lead">Back in Singapore for the last night — on Sentosa Island this time, with one more day of fun before the flight home.</p>
+        </div>
+      </div>
+
+      <div class="card hotel-card">
+        <div class="hotel-emoji">🌅</div>
+        <div class="hotel-text">
+          <h3>Village Hotel Sentosa by Far East Hospitality — Family Room</h3>
+          <p>1 night · 2 → 3 April · up at Imbiah Lookout, walkable to the beaches, luge and cable car.</p>
+          <ul class="facts">
+            <li>36 m² · sleeps 4</li>
+            <li>2 king beds (or 1 king + 2 singles)</li>
+            <li>Free parking · free Wi‑Fi</li>
+            <li>SGD 10 resort credit</li>
+            <li>≈ €421 / night (member price)</li>
+          </ul>
+          <a class="btn btn-map" target="_blank" rel="noopener"
+             href="https://www.google.com/maps/search/?api=1&query=Village+Hotel+Sentosa+by+Far+East+Hospitality">📍 Open hotel in Maps</a>
+        </div>
+      </div>
+
+      <div class="card route-card">
+        <div class="route-head">
+          <h3>🗺️ Your day on Sentosa</h3>
+          <a class="btn btn-route" target="_blank" rel="noopener"
+             href="https://www.google.com/maps/dir/Village+Hotel+Sentosa/Universal+Studios+Singapore/SEA+Aquarium+Singapore/Skyline+Luge+Sentosa/Palawan+Beach+Sentosa/SkyHelix+Sentosa">
+            ▶ Open route in Google Maps
+          </a>
+        </div>
+        <p class="route-note">Staying right on the island means a beach sunset when you arrive on the 2nd, then a whole day to play on the 3rd before checking out for the evening flight.</p>
+        <ol class="stops">
+          <li><strong>Village Hotel Sentosa</strong> — check in &amp; drop the bags</li>
+          <li><strong>Universal Studios Singapore</strong> — rides for both ages 🎢</li>
+          <li><strong>S.E.A. Aquarium</strong> — one of the world's largest 🐠</li>
+          <li><strong>Skyline Luge Sentosa</strong> — gravity karts, a kids' favourite 🛷</li>
+          <li><strong>Siloso &amp; Palawan Beach</strong> — sand &amp; water play 🏖️</li>
+          <li><strong>SkyHelix Sentosa</strong> — open‑air panorama 🎡</li>
+        </ol>
+        <p class="route-tip">💡 You won't fit all of this in — pick a big <strong>Universal</strong> rides day, or a relaxed <strong>beach + luge</strong> morning. Check out, store the bags, then it's ≈ 25 min to Changi Airport for the 21:35 flight.</p>
+      </div>
+    </section>
+
   </main>
 
   <footer class="footer">
@@ -367,5 +453,7 @@
   <a href="#top" class="to-top" aria-label="Back to top">↑</a>
 
   <script src="script.js"></script>
+  <script src="https://unpkg.com/globe.gl@2"></script>
+  <script src="globe.js"></script>
 </body>
 </html>
