@@ -2,12 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <script>document.documentElement.classList.add('js');</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Family itinerary 2027 — Helsinki, Singapore & Phú Quốc. Flights, hotels, sightseeing routes and tips." />
   <title>Asia Trip 2027 · Helsinki › Singapore › Phú Quốc</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>" />
 </head>
@@ -16,7 +17,7 @@
   <!-- ============ NAV ============ -->
   <header class="topbar" id="top">
     <a class="brand" href="#top">
-      <span class="brand-plane">✈</span> Asia&nbsp;2027
+      <span class="brand-mark" aria-hidden="true"></span> ASIA·2027
     </a>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -35,20 +36,38 @@
   <!-- ============ HERO ============ -->
   <section class="hero">
     <div class="hero-inner">
-      <p class="kicker">Family adventure · 2 adults + kids (6&nbsp;&amp;&nbsp;11)</p>
-      <h1>Helsinki <span>›</span> Singapore <span>›</span> Phú&nbsp;Quốc</h1>
-      <p class="hero-dates">19 March – 4 April 2027 · flying Finnair</p>
-      <div class="hero-flags">
-        <span title="Germany">🇩🇪</span><span class="arrow">→</span>
-        <span title="Finland">🇫🇮</span><span class="arrow">→</span>
-        <span title="Singapore">🇸🇬</span><span class="arrow">→</span>
-        <span title="Vietnam">🇻🇳</span>
+      <p class="eyebrow">Family itinerary · 19 Mar – 4 Apr 2027 · 2 adults + kids 6 &amp; 11</p>
+      <h1>The long way <em>south.</em></h1>
+      <p class="hero-sub">Frankfurt to Helsinki to Singapore to Phú&nbsp;Quốc — and home again. Seventeen days chasing the warmth, late March into April.</p>
+
+      <div class="ribbon" role="img" aria-label="Route: Frankfurt, Helsinki, Singapore, Phú Quốc, Singapore, Frankfurt">
+        <div class="ribbon-track">
+          <div class="ribbon-line" aria-hidden="true"></div>
+          <div class="ribbon-plane" aria-hidden="true">✈</div>
+          <ol class="ribbon-stops" aria-hidden="true">
+            <li><span class="rb-dot"></span><span class="rb-code">FRA</span></li>
+            <li><span class="rb-dot"></span><span class="rb-code">HEL</span></li>
+            <li><span class="rb-dot"></span><span class="rb-code">SIN</span></li>
+            <li><span class="rb-dot"></span><span class="rb-code">PQC</span></li>
+            <li><span class="rb-dot"></span><span class="rb-code">SIN</span></li>
+            <li><span class="rb-dot"></span><span class="rb-code">FRA</span></li>
+          </ol>
+        </div>
       </div>
+
+      <div class="chips">
+        <span class="chip"><b>17</b> days</span>
+        <span class="chip"><b>4</b> travellers</span>
+        <span class="chip"><b>5</b> flights</span>
+        <span class="chip"><b>3</b> countries</span>
+      </div>
+
       <div class="hero-cta">
-        <a href="#helsinki" class="btn btn-light">🗺️ Helsinki route</a>
-        <a href="#singapore" class="btn btn-light">🗺️ Singapore routes</a>
+        <a href="#globe" class="btn btn-light">🌍 Fly the route</a>
+        <a href="#helsinki" class="btn btn-light">🗺️ Helsinki day</a>
         <a href="#phuquoc" class="btn btn-light">🌴 Phú Quốc must‑dos</a>
       </div>
+      <p class="scroll-cue">Scroll to begin</p>
     </div>
   </section>
 
@@ -56,8 +75,9 @@
 
     <!-- ============ OVERVIEW ============ -->
     <section id="overview" class="section">
-      <h2 class="section-title">Trip at a glance</h2>
-      <p class="section-lead">Three stops, sixteen days. One night up north in the Finnish snow, a few days in the city‑state, then a long, slow island stretch in Vietnam.</p>
+      <p class="eyebrow">Itinerary · 6 stops · 2 airlines</p>
+      <h2 class="section-title">The route, end to end</h2>
+      <p class="section-lead">Four places, seventeen days: a night in the Finnish cold, the city‑state's gardens, a long, slow island stretch in Vietnam, then one last island night beside Singapore before the flight home.</p>
 
       <div class="timeline">
         <div class="tl-item tl-hel">
@@ -109,8 +129,9 @@
 
     <!-- ============ GLOBE / JOURNEY ============ -->
     <section id="globe" class="section globe-section">
-      <h2 class="section-title">🌍 The whole journey</h2>
-      <p class="section-lead">Spin the Earth, or step through the trip one leg at a time — from Frankfurt all the way to Phú Quốc and back.</p>
+      <p class="eyebrow">Interactive · drag · zoom · or step leg by leg</p>
+      <h2 class="section-title">Fly the whole route</h2>
+      <p class="section-lead">Spin the Earth, or walk the trip one flight at a time — Frankfurt to Phú Quốc and all the way back.</p>
 
       <div class="globe-wrap">
         <div id="globeViz" class="globe-viz" role="img" aria-label="Interactive 3D globe of the trip route"></div>
@@ -137,8 +158,9 @@
 
     <!-- ============ FLIGHTS ============ -->
     <section id="flights" class="section section-alt">
-      <h2 class="section-title">✈️ Flights</h2>
-      <p class="section-lead">Finnair for the long‑haul legs, Scoot for the Singapore ↔ Phú Quốc hops · 4 passengers. Times are local.</p>
+      <p class="eyebrow">5 flights · all times local</p>
+      <h2 class="section-title">Boarding passes</h2>
+      <p class="section-lead">Finnair carries the long hauls; Scoot runs the two short Singapore ↔ Phú Quốc hops. Four of us, all the way.</p>
 
       <div class="flight-list">
         <article class="flight">
@@ -186,11 +208,12 @@
 
     <!-- ============ HELSINKI ============ -->
     <section id="helsinki" class="section city city-hel">
-      <div class="city-head">
-        <span class="city-emoji">🇫🇮</span>
-        <div>
+      <div class="leg-head">
+        <span class="leg-num">01</span>
+        <div class="leg-meta">
+          <p class="eyebrow">🇫🇮 Leg 01 · 60°N · 19–20 Mar · 1 night</p>
           <h2 class="section-title">Helsinki</h2>
-          <p class="section-lead">One crisp night in the Finnish capital — make the daylight hours count.</p>
+          <p class="section-lead">One crisp night in the Finnish capital — make the short daylight hours count.</p>
         </div>
       </div>
 
@@ -231,11 +254,12 @@
 
     <!-- ============ SINGAPORE ============ -->
     <section id="singapore" class="section city city-sin">
-      <div class="city-head">
-        <span class="city-emoji">🇸🇬</span>
-        <div>
+      <div class="leg-head">
+        <span class="leg-num">02</span>
+        <div class="leg-meta">
+          <p class="eyebrow">🇸🇬 Leg 02 · 1°N · 21–24 Mar · 3 nights</p>
           <h2 class="section-title">Singapore</h2>
-          <p class="section-lead">Three nights, two big days — gardens and superheroes.</p>
+          <p class="section-lead">Three nights, two big days — futuristic gardens and famous wildlife.</p>
         </div>
       </div>
 
@@ -298,9 +322,10 @@
 
     <!-- ============ PHU QUOC ============ -->
     <section id="phuquoc" class="section city city-pq">
-      <div class="city-head">
-        <span class="city-emoji">🌴</span>
-        <div>
+      <div class="leg-head">
+        <span class="leg-num">03</span>
+        <div class="leg-meta">
+          <p class="eyebrow">🇻🇳 Leg 03 · 10°N · 24 Mar – 2 Apr · 9 nights</p>
           <h2 class="section-title">Phú Quốc</h2>
           <p class="section-lead">Nine slow island days on Khem Beach — here are the three trips not to miss.</p>
         </div>
@@ -397,9 +422,10 @@
 
     <!-- ============ SENTOSA FINALE ============ -->
     <section id="sentosa" class="section city city-sin">
-      <div class="city-head">
-        <span class="city-emoji">🏖️</span>
-        <div>
+      <div class="leg-head">
+        <span class="leg-num">04</span>
+        <div class="leg-meta">
+          <p class="eyebrow">🇸🇬 Leg 04 · 1°N · 2–3 Apr · 1 night</p>
           <h2 class="section-title">Sentosa finale</h2>
           <p class="section-lead">Back in Singapore for the last night — on Sentosa Island this time, with one more day of fun before the flight home.</p>
         </div>
@@ -446,8 +472,9 @@
   </main>
 
   <footer class="footer">
-    <p>Made for our family trip · March – April 2027 ✈️🌏</p>
-    <p class="footer-sub">Flight times and hotel details from the booking. Sightseeing routes open in Google Maps — adjust the order or travel mode as you like.</p>
+    <span class="brand-mark" aria-hidden="true"></span>
+    <p>Frankfurt → Helsinki → Singapore → Phú Quốc → Sentosa → home</p>
+    <p class="footer-sub">Our family trip, March – April 2027. Flight times and hotel details are from the bookings; every sightseeing route opens in Google Maps, so reorder the stops or change the travel mode to suit the day.</p>
   </footer>
 
   <a href="#top" class="to-top" aria-label="Back to top">↑</a>
